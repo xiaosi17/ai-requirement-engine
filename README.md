@@ -171,7 +171,7 @@ pnpm start
 
 ## 开源协议
 
-本项目基于 [AGPL-3.0](LICENSE) 协议开源。
+本项目基于 [MIT](LICENSE) 协议开源。
 
 ## 致谢
 
